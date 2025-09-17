@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+}
+
+.container {
+  background-color: #c1f7c2;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 750px;
+  border: 5px solid green;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Top section */
+.top-section {
+  display: flex;
+  background-color: #a4dbf7;
+  padding: 10px;
+  justify-content: space-around;
+  border: 3px solid blue;
+}
+
+.box {
+  height: 60px;
+  width: 225px;
+  border: 3px solid salmon;
+}
+
+.center-box {
+  display: flex;
+  gap: 0px;
+  justify-content: center;
+  align-items: center;
+  border: 10px solid salmon;
+  width: 200px;
+  height: 30px;
+}
+
+.sub-box {
+  flex: 1;
+  height: 100%;
+  border: 5px solid red;
+}
+
+/* Middle section */
+.middle-section {
+  display: flex;
+  gap: 10px;
+}
+
+.large-box {
+  flex: 2;
+  height: 200px;
+  border: 5px solid brown;
+}
+
+.right-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.small-box {
+  flex: 1;
+  border: 3px solid brown;
+}
+
+/* Bottom section */
+.bottom-section {
+  display: flex;
+  justify-content: space-around;
+  background-color: #a4dbf7;
+  padding: 10px;
+  border: 3px solid blue;
+}
+
+.purple {
+  background-color: #e0dbff;
+  border: 3px solid blue;
+}
+
+.light-orange {
+  background-color: #ffdcb0;
+}
+
+.pink {
+  background-color: #ffbebe;
+}
